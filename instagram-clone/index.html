@@ -7,40 +7,60 @@
     <title>Oldagram</title>
   </head>
   <body>
-    <header>
-      <img src="./images/logo.png" alt="Oldagram logo" class="logo" />
-
-      <img
-        src="./images/user-avatar.png"
-        alt="User avatar image"
-        class="avatar"
-      />
-    </header>
-
     <main class="container">
-      <div class="card">
-        <header class="post-header"></header>
+      <header class="site-header">
+        <img src="./images/logo.png" alt="Oldagram logo" class="logo" />
 
-        <img src="./images/avatar-vangogh.jpg" alt="" class="post-img" />
+        <img
+          src="./images/user-avatar.png"
+          alt="User avatar image"
+          class="avatar"
+        />
+      </header>
 
-        <div class="post-details">
-          <div class="icon-container">
-            <img src="./images/icon-heart.png" alt="Heart icon" class="icon" />
+      <div class="posts-container">
+        <div class="card">
+          <header class="post-header">
             <img
-              src="./images/icon-comment.png"
-              alt="Comment icon"
-              class="icon"
+              src="./images/avatar-vangogh.jpg"
+              alt="Post users avatar"
+              class="post-avatar"
             />
-            <img
-              src="./images/icon-dm.png"
-              alt="Direct message icon"
-              class="icon"
-            />
+
+            <div class="post-details">
+              <p class="post__user-name">Vincent van Gogh</p>
+              <p class="post__location">Zudert, Netherlands</p>
+            </div>
+          </header>
+
+          <img src="./images/post-vangogh.jpg" alt="" class="post-img" />
+
+          <div class="post-info">
+            <div class="icon-container">
+              <img
+                src="./images/icon-heart.png"
+                alt="Heart icon"
+                class="icon"
+              />
+              <img
+                src="./images/icon-comment.png"
+                alt="Comment icon"
+                class="icon"
+              />
+              <img
+                src="./images/icon-dm.png"
+                alt="Direct message icon"
+                class="icon"
+              />
+            </div>
+
+            <p class="likes">21,492 likes</p>
+
+            <p class="comment">
+              <span class="comment-name">vincey1853</span> just took a few
+              mushrooms lol
+            </p>
           </div>
-
-          <p class="likes"></p>
-
-          <p class="comment"></p>
         </div>
       </div>
     </main>
