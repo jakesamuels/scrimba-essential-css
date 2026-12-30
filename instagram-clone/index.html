@@ -7,62 +7,20 @@
     <title>Oldagram</title>
   </head>
   <body>
-    <main class="container">
+    <main class="app-container">
       <header class="site-header">
-        <img src="./images/logo.png" alt="Oldagram logo" class="logo" />
+        <img src="./images/logo.png" alt="Oldagram logo" class="site-logo" />
 
         <img
           src="./images/user-avatar.png"
           alt="User avatar image"
-          class="avatar"
+          class="site-avatar"
         />
       </header>
 
-      <div class="posts-container">
-        <div class="card">
-          <header class="post-header">
-            <img
-              src="./images/avatar-vangogh.jpg"
-              alt="Post users avatar"
-              class="post-avatar"
-            />
-
-            <div class="post-details">
-              <p class="post__user-name">Vincent van Gogh</p>
-              <p class="post__location">Zudert, Netherlands</p>
-            </div>
-          </header>
-
-          <img src="./images/post-vangogh.jpg" alt="" class="post-img" />
-
-          <div class="post-info">
-            <div class="icon-container">
-              <img
-                src="./images/icon-heart.png"
-                alt="Heart icon"
-                class="icon"
-              />
-              <img
-                src="./images/icon-comment.png"
-                alt="Comment icon"
-                class="icon"
-              />
-              <img
-                src="./images/icon-dm.png"
-                alt="Direct message icon"
-                class="icon"
-              />
-            </div>
-
-            <p class="likes">21,492 likes</p>
-
-            <p class="comment">
-              <span class="comment-name">vincey1853</span> just took a few
-              mushrooms lol
-            </p>
-          </div>
-        </div>
-      </div>
+      <div class="posts-container" id="posts-container"></div>
     </main>
+
+    <script src="script.js"></script>
   </body>
 </html>
